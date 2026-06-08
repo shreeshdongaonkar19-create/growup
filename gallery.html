@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="main.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grow Up - Plant Gallery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class=" font-sans">
+
+ 
+        <nav class="navbar">
+    <div class="green">
+        <a href="#">
+            <b>Grow</b><span class="brown">Up</span>
+        </a>
+    </div>
+
+	<!-- Button -->
+<button onclick="openDrawer()" 
+  class="px-4 py-2 bg-green-600 text-white rounded-lg shadow hover:bg-green-700 transition">
+  ☰ Menu
+</button>
+
+<!-- Drawer -->
+<div class="fixed top-0 left-0 h-full w-64 bg-white shadow-lg transform -translate-x-full transition duration-300">
+
+  <!-- Header -->
+  <div class="p-4 bg-green-600 text-white text-xl font-bold">
+     Plant Menu
+  </div>
+	<button onclick="closeDrawer()" 
+  class="absolute top-3 right-3 text-gray-600 hover:text-red-500 text-xl">
+  ✕
+</button>
+  <!-- Links -->
+  <ul class="p-4 space-y-3 text-gray-700">
+    <li><a href="#" class="block hover:text-green-600">Home</a></li>
+    <li><a href="#" class="block hover:text-green-600">Shop Plants</a></li>
+    <li><a href="#" class="block hover:text-green-600">Categories</a></li>
+    <li><a href="#" class="block hover:text-green-600">Sell</a></li>
+    <li><a href="#" class="block hover:text-green-600">Green Gallery</a></li>
+	<li><a href="#" class="block hover:text-green-600">Sign in</a></li>
+	<li><a href="#" class="block hover:text-green-600">Login</a></li>
+  </ul>
+
+</div>
+    
+</nav>
+
+
+ <!-- Plant Gallery Section -->
+<div class="p-6">
+  <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5">
+
+    <!-- Image Card -->
+    <div class="group relative overflow-hidden rounded-2xl">
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+           class="w-full h-60 object-cover transform group-hover:scale-110 group-hover:rotate-1 transition duration-500 ease-in-out" />
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition duration-500 flex items-center justify-center">
+        <p class="text-white text-lg font-semibold tracking-wide">Monstera</p>
+      </div>
+    </div>
+
+    <div class="group relative overflow-hidden rounded-2xl">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb"
+           class="w-full h-60 object-cover transform group-hover:scale-110 transition duration-500" />
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+        <p class="text-white">Succulent</p>
+      </div>
+    </div>
+
+    <div class="group relative overflow-hidden rounded-2xl">
+      <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7"
+           class="w-full h-60 object-cover transform group-hover:scale-110 transition duration-500" />
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+        <p class="text-white">Cactus</p>
+      </div>
+    </div>
+
+    <div class="group relative overflow-hidden rounded-2xl">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+           class="w-full h-60 object-cover transform group-hover:scale-110 transition duration-500" />
+      <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
+        <p class="text-white">Ficus</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+  <footer class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto flex md:items-center lg:items-start md:flex-row md:flex-nowrap flex-wrap flex-col">
+    <div class="w-64 flex-shrink-0 md:mx-0 mx-auto text-center md:text-left">
+      <a class="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
+        <div>
+			<img src="logonew.png">
+		</div>
+      </a>
+      <p class="mt-2 text-sm text-gray-500">Best Enviromental Deals Here</p>
+    </div>
+    <div class="flex-grow flex flex-wrap md:pl-20 -mb-10 md:mt-0 mt-10 md:text-left text-center">
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">CATEGORIES</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Cactus </a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Trailing Vine Plant</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Carnivorse Plant</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">House Plant</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">Futre Plans</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Add More Plant Varieties</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Online Plant Store</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Plant Care Guides</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Community & Blog</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">Help</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">FAQs</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Plant Care Tips</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Privacy Policy</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Help Center</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">Resources</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Gardening Tips</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Plant Blog</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Plant Categories</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">New Arrivals</a>
+          </li>
+        </nav>
+      </div>
+    </div>
+  </div>
+  <div class="bg-gray-100">
+    <div class="container mx-auto py-4 px-5 flex flex-wrap flex-col sm:flex-row">
+      <p class="text-gray-500 text-sm text-center sm:text-left">© 2026 GrowUp —
+        <a href="https://twitter.com/knyttneve" rel="noopener noreferrer" class="text-gray-600 ml-1" target="_blank">$hreesh</a>
+      </p>
+      <span class="inline-flex sm:ml-auto sm:mt-0 mt-2 justify-center sm:justify-start">
+        <a class="ml-3 text-gray-500">
+          <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0" class="w-5 h-5" viewBox="0 0 24 24">
+            <path stroke="none" d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"></path>
+            <circle cx="4" cy="4" r="2" stroke="none"></circle>
+          </svg>
+        </a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script>
+	
+			  const drawer = document.querySelector('.fixed');
+			  
+			  function openDrawer() {
+				drawer.classList.remove('-translate-x-full');
+			  }
+
+			  function closeDrawer() {
+				drawer.classList.add('-translate-x-full');
+			  }
+</script>
+</body>
+</html>

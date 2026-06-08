@@ -1,0 +1,115 @@
+.img{
+    width: 50px;
+    height: 50px;
+}
+
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 7%;
+    background: white;
+    box-shadow: rgba(11, 202, 43, 0.3) 0px 2px 8px;
+}
+
+
+.green{
+    font-size: 25px;
+}
+
+.green a{
+    text-decoration: none;
+    color: #5CA904;
+}
+
+.brown{
+    color: #800020;
+}
+
+
+.nav-links{
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li{
+    margin-left: 30px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+
+.nav-links a:hover{
+    color: #5CA904;
+}
+
+
+.menu-toggle{
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+
+@media(max-width:768px){
+
+    .nav-links{
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        text-align: center;
+        display: none;
+        box-shadow: rgba(11, 202, 43, 0.3) 0px 2px 8px;
+    }
+
+    .nav-links li{
+        margin: 15px 0;
+    }
+
+    .nav-links.active{
+        display: flex;
+    }
+
+    .menu-toggle{
+        display: block;
+    }
+}
+
+.hell{
+    background-color: ;
+}
+
+
+.yedy{
+    margin-top: :5%;
+}
+
+.best{
+    font-size: :60px;
+     
+}
+
+.green{
+    color: #5CA904;
+    font-size: :50px;
+}
+
+.helop{
+    transition-property: box-shadow;
+  transition-duration: 2s;
+  transition-timing-function: linear;
+  transition-delay: 1s; 
+box-shadow: rgba(11, 202, 43, 0.3) 0px 2px 8px;
+}
+
+.helop :hover{
+    box-shadow: rgba(11, 202, 43, 0.3) 0px 2px 8px;
+}
